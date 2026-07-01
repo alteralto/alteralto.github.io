@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Алексей Ткаченко — AI Product Engineer · портфолио</title>
+<meta name="description" content="Алексей Ткаченко — AI Product Engineer / ML-DS. Архитектор, собирающий AI-продукты полного цикла: ArchNorm (RAG-нормоконтроль), ML-кейсы, агентные системы.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --graphite:#2C3036; --graphite-d:#20242A; --bone:#F3EFE9; --cream:#F1ECE3;
+    --ink:#2A2520; --body:#3C352E; --steel:#CBC2B4; --mute:#8A8175;
+    --corten:#A6553C; --patina:#5E7C6E; --slate:#6B7177; --line:#E2DBCE;
+    --sans:'Inter',system-ui,'Segoe UI',Roboto,Arial,sans-serif;
+    --head:'Bahnschrift','Archivo Narrow','Oswald',var(--sans);
+  }
+  *{box-sizing:border-box} html{scroll-behavior:smooth}
+  body{margin:0;font-family:var(--sans);color:var(--body);background:var(--bone);line-height:1.55;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,.kicker,.brand{font-family:var(--head);letter-spacing:.01em}
+  h2{font-size:clamp(1.5rem,3vw,2.1rem);color:var(--ink);margin:0 0 .2em;line-height:1.12}
+  h3{font-size:1.08rem;color:var(--ink);margin:0 0 .35em}
+  p{margin:.5em 0}
+  a{color:var(--corten);text-decoration:none} a:hover{text-decoration:underline}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  .kicker{text-transform:uppercase;letter-spacing:.18em;font-size:.72rem;font-weight:600;color:var(--corten)}
+  section{padding:60px 0;border-bottom:1px solid var(--line)}
+  .lead{font-size:1.1rem;color:var(--body);max-width:64ch}
+
+  .top{position:sticky;top:0;z-index:10;background:rgba(44,48,54,.96);backdrop-filter:blur(6px);border-bottom:1px solid #383d44}
+  .top .wrap{display:flex;align-items:center;gap:20px;height:56px}
+  .brand{font-weight:700;color:var(--bone);font-size:1.05rem}
+  .brand b{color:var(--corten)}
+  .top nav{margin-left:auto;display:flex;gap:20px;flex-wrap:wrap}
+  .top nav a{color:#C6CBD0;font-size:.85rem;font-weight:500}
+  .top nav a:hover{color:#fff;text-decoration:none}
+
+  .hero{background:linear-gradient(180deg,var(--graphite),var(--graphite-d));color:var(--bone);border-bottom:none;position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(255,255,255,.03) 0 1px,transparent 1px 9px);pointer-events:none}
+  .hero .wrap{position:relative;padding-top:70px;padding-bottom:70px}
+  .hero h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.05;color:#fff;margin:.15em 0 .3em;max-width:20ch}
+  .hero .sub{font-size:1.15rem;color:#D7D2C7;max-width:56ch}
+  .stats{display:flex;gap:16px;flex-wrap:wrap;margin:28px 0 24px}
+  .stat{background:#262a30;border-left:3px solid var(--corten);padding:12px 16px;min-width:150px}
+  .stat.p{border-left-color:var(--patina)}
+  .stat .n{font-family:var(--head);font-size:1.6rem;color:#fff;line-height:1}
+  .stat .l{font-size:.74rem;color:#A9AfB5;margin-top:6px;text-transform:uppercase;letter-spacing:.08em}
+  .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:4px}
+  .btn{display:inline-block;padding:11px 20px;font-weight:600;font-size:.9rem;border-radius:2px}
+  .btn.primary{background:var(--corten);color:#fff}
+  .btn.ghost{border:1px solid #4a5057;color:#E7E4DD}
+  .btn:hover{text-decoration:none;opacity:.93}
+
+  .grid{display:grid;gap:18px}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  @media(max-width:820px){.g2{grid-template-columns:1fr}.top nav{display:none}}
+
+  .card{background:#fff;border:1px solid var(--line);border-left:3px solid var(--corten);padding:20px 22px;border-radius:2px;
+    box-shadow:0 1px 2px rgba(32,36,42,.04),0 14px 30px -16px rgba(32,36,42,.14);transition:transform .25s,box-shadow .25s}
+  .card:hover{transform:translateY(-2px);box-shadow:0 22px 46px -18px rgba(166,85,60,.22)}
+  .card.p{border-left-color:var(--patina)}
+  .card .role{font-family:var(--head);font-size:.72rem;letter-spacing:.1em;color:var(--corten);text-transform:uppercase}
+  .card.p .role{color:var(--patina)}
+  .card p{font-size:.95rem;color:var(--body)}
+  .card .metr{font-family:var(--head);color:var(--ink);font-size:.9rem;margin-top:8px}
+  .card .metr b{color:var(--corten)}
+  .card .links{margin-top:10px;font-size:.85rem}
+  .flag{grid-column:1/-1;border-left-width:4px}
+  .flag .big{display:flex;gap:26px;flex-wrap:wrap;margin-top:10px}
+  .flag .big .m{font-family:var(--head)} .flag .big .m b{color:var(--corten);font-size:1.5rem}
+  .flag .big .m span{display:block;font-size:.72rem;color:var(--mute);text-transform:uppercase;letter-spacing:.06em}
+
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .chip{font-family:var(--head);font-size:.8rem;letter-spacing:.03em;background:var(--cream);border:1px solid var(--line);color:var(--body);padding:6px 11px;border-radius:2px}
+  .chip:hover{border-color:var(--corten);color:var(--ink)}
+
+  footer{background:var(--graphite-d);color:#B9BEC4;padding:44px 0;border:none}
+  footer .wrap{display:flex;gap:24px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+  footer a{color:#E7E4DD}
+  .note{font-size:.8rem;color:var(--mute);margin-top:8px}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand">Алексей <b>Ткаченко</b></div>
+    <nav>
+      <a href="#projects">Проекты</a>
+      <a href="#stack">Стек</a>
+      <a href="#contact">Контакты</a>
+      <a href="https://archnorm.ru">archnorm.ru</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="kicker">AI Product Engineer · ML / DS · Agentic Workflows</div>
+    <h1>Архитектор, который собирает AI-продукты</h1>
+    <p class="sub">От исследования проблемы и данных — до обучаемого пайплайна, продукта и инфраструктуры. Флагман — <b>ArchNorm</b>: RAG-нормоконтроль строительной документации с проверяемой ссылкой на норму.</p>
+    <div class="stats">
+      <div class="stat"><div class="n">94,7%</div><div class="l">Hit@3 · ArchNorm retrieval</div></div>
+      <div class="stat p"><div class="n">1 место</div><div class="l">хакатон МФТИ (Цифриум)</div></div>
+      <div class="stat"><div class="n">полный цикл</div><div class="l">проблема → метрика → прод</div></div>
+    </div>
+    <div class="btns">
+      <a class="btn primary" href="https://archnorm.ru">Демо ArchNorm</a>
+      <a class="btn ghost" href="https://alteralto.github.io/ArchNorm-tech/">Техническая витрина</a>
+      <a class="btn ghost" href="https://github.com/alteralto">GitHub</a>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="kicker">Профиль</div>
+    <h2>Архитектурное мышление × ML-инженерия</h2>
+    <p class="lead">Архитектурное образование дало системное мышление — видеть ситуацию целиком: пользователя, заказчика, ограничения, контекст. AI/ML и agentic workflow стали инструментом: убирать рутину и собирать продукты, которые реально нужны. Отдельно ценю инженерную дисциплину — принимать решения по метрике, в том числе отклонять собственные гипотезы, когда прогон говорит «нет».</p>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="kicker">Проекты</div>
+    <h2>Кейсы: AI / ML / продукт</h2>
+    <div class="grid g2" style="margin-top:22px">
+
+      <div class="card flag">
+        <div class="role">Флагман · автор полного цикла</div>
+        <h3>ArchNorm — AI-нормоконтроль строительной документации</h3>
+        <p>Прозрачный RAG-пайплайн без фреймворков: чанкинг по структуре нормы → BGE-M3 / ChromaDB → reranker → разрешение перекрёстных ссылок → ответ с документом, пунктом, страницей и цитатой. Мультиагентность, VLM (Qwen3-VL), два контура из одного кода (локальный on-prem llama.cpp / облако Yandex Cloud), Docker + CI/CD, PII-редакция. Ответ без источника не выдаётся — годится для нормоконтроля, а не «болталка».</p>
+        <div class="big">
+          <div class="m"><b>94,7%</b><span>Hit@3 (n=132)</span></div>
+          <div class="m"><b>0,88</b><span>NDCG@10</span></div>
+          <div class="m"><b>~2 ч → 7 мин</b><span>поиск нормы</span></div>
+          <div class="m"><b>on-prem</b><span>данные не уходят</span></div>
+        </div>
+        <div class="links"><a href="https://archnorm.ru">archnorm.ru</a> · <a href="https://alteralto.github.io/ArchNorm-tech/">техническая витрина (под капотом)</a></div>
+      </div>
+
+      <div class="card">
+        <div class="role">Хакатон МФТИ · капитан · 1 место (9,7/10)</div>
+        <h3>Cifrium ML — прогноз исходов студентов LMS</h3>
+        <p>Прогноз перевода в модуль, сохранения активности и <b>риска оттока</b>. Feature engineering по «сырым» логам (RFM-активность, task-struggle, потребление контента), <b>ансамбль из 3 веток</b> (нейросеть / tree-stack / temporal), честная <b>out-of-time</b> валидация (train Module 1 → test Module 2). Итог — не скор, а ranked-дашборд куратора с объяснением риска и действием.</p>
+        <div class="metr">Отток: recall <b>0,98</b> (166 из 170) · капитан «Long live 52»</div>
+      </div>
+
+      <div class="card p">
+        <div class="role">VK Case Champ · выполнил самостоятельно</div>
+        <h3>S-Commerce стратегия ВКонтакте</h3>
+        <p>EDA данных VK AdBlogger (оферы, размещения, статистика, заказы): выявил дисбаланс «просмотры ≠ продажи», сегментировал категории по конверсии/GMV. Решение <b>«Smart Format»</b> — дифференциация форматов контента (клипы / лонгриды / спецпроекты) под кластеры товаров.</p>
+        <div class="metr">Прогноз <b>GMV +25–30%</b> · весь цикл: анализ → стратегия → презентация</div>
+      </div>
+
+      <div class="card">
+        <div class="role">ИТМО МегаШкола · Persona Lab</div>
+        <h3>Melissa / NetTyan — AI-VTuber (MAS)</h3>
+        <p>Мультиагентный AI-персонаж: голос (STT/TTS), общение и действия в Minecraft (собственный modpack) и Twitch, перемещение, квесты, восприятие пространства вокруг и команд игроков. Цикл восприятие → планирование → действие.</p>
+        <div class="metr">Multi-agent system · voice · game/stream integration</div>
+      </div>
+
+      <div class="card">
+        <div class="role">Yandex · AI-skills</div>
+        <h3>SourceCraft — агентные скиллы для code-assistant</h3>
+        <p>Пользовательские AI-skills для code-assistant Яндекса: автоматизация рутинных задач разработки — PR / CI / YAML / JSON workflow. SKILL.md, MCP-ready логика.</p>
+        <div class="metr">agentic workflows · developer automation</div>
+      </div>
+
+      <div class="card p">
+        <div class="role">Прикладные кейсы</div>
+        <h3>Физтех.Решение · OpenCityFest 2026</h3>
+        <p><b>Физтех.Решение:</b> пилот внедрения ИИ для нефтяной компании (downstream) — прогноз спроса АЗС (гибрид ML + GenAI/GigaChat MAX), predictive maintenance НПЗ (цифровой двойник), оптимизация маршрутов ГСМ; эффект пилота ~13–15 млн ₽/год. <b>OpenCityFest 2026:</b> концепт городской мобильности — навигация по кластерам, mixed reality, 3D-навигатор, беспилотный транспорт.</p>
+        <div class="metr">digital twins · urban mobility · MR</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="stack">
+  <div class="wrap">
+    <div class="kicker">Стек</div>
+    <h2>Технологии</h2>
+    <div class="chips">
+      <span class="chip">Python</span><span class="chip">SQL</span><span class="chip">pandas / NumPy</span><span class="chip">scikit-learn</span>
+      <span class="chip">RAG</span><span class="chip">BGE-M3</span><span class="chip">ChromaDB / Qdrant / FAISS</span><span class="chip">reranking (BM25 / CE)</span>
+      <span class="chip">YandexGPT / GigaChat</span><span class="chip">llama.cpp / GGUF</span><span class="chip">vLLM</span><span class="chip">Qwen3-VL (VLM)</span>
+      <span class="chip">агенты / MAS</span><span class="chip">smolagents / LangGraph</span><span class="chip">MCP</span><span class="chip">FastAPI</span>
+      <span class="chip">Docker</span><span class="chip">GitHub Actions</span><span class="chip">Caddy / TLS</span><span class="chip">Yandex Cloud</span>
+      <span class="chip">Tauri 2</span><span class="chip">Presidio (PII)</span><span class="chip">Ed25519 licensing</span><span class="chip">pytest</span>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <div>
+      <div class="brand" style="font-size:1.2rem">Алексей <b style="color:var(--corten)">Ткаченко</b></div>
+      <p class="note">AI Product Engineer · ML / DS · Agentic Workflows. Архитектор → ML/DL → AI-продукты.</p>
+    </div>
+    <div style="text-align:right">
+      <p><a href="https://t.me/altarch">@altarch</a> · <a href="mailto:xelartn75@gmail.com">xelartn75@gmail.com</a> · <a href="https://github.com/alteralto">github.com/alteralto</a></p>
+      <p class="note">Демо: <a href="https://archnorm.ru">archnorm.ru</a> · Техническая витрина ArchNorm: <a href="https://alteralto.github.io/ArchNorm-tech/">alteralto.github.io/ArchNorm-tech</a></p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
